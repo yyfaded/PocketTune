@@ -14,14 +14,24 @@ PocketTune 是一款 Android 音乐播放器。部分界面采用液态玻璃效
 ## 界面预览
 
 ### 首页演示
-1. [酷狗音乐概念版风格首页（视频）](docs/media/kugou-home.mp4)
-2. [QQ 音乐风格首页（视频）](docs/media/qq-home.mp4)
+1. 酷狗音乐概念版风格首页
+2. QQ 音乐风格首页
+
+<p align="center">
+  <img src="docs/media/kugou-home.gif" width="240" alt="酷狗音乐概念版风格首页" />
+  <img src="docs/media/qq-home.gif" width="240" alt="QQ 音乐风格首页" />
+</p>
 
 ### 播放器样式
+1. 竖屏播放器样式
+2. 横屏播放器：封面时钟、自适应播放页
+3. 横屏播放器：MV 沉浸歌词、经典分栏、封面墙
 
-| 1. 竖屏播放器样式 | 2. 横屏播放器：封面时钟、自适应播放页 | 3. 横屏播放器：MV 沉浸歌词、经典分栏、封面墙 |
-| :---: | :---: | :---: |
-| <img src="docs/media/01-portrait-players.jpg" width="240" alt="竖屏播放器样式" /> | <img src="docs/media/02-landscape-players-1.jpg" width="240" alt="横屏播放器：封面时钟、自适应播放页" /> | <img src="docs/media/03-landscape-players-2.jpg" width="240" alt="横屏播放器：MV 沉浸歌词、经典分栏、封面墙" /> |
+<p align="center">
+  <img src="docs/media/01-portrait-players.jpg" width="240" alt="竖屏播放器样式" />
+  <img src="docs/media/02-landscape-players-1.jpg" width="240" alt="横屏播放器：封面时钟、自适应播放页" />
+  <img src="docs/media/03-landscape-players-2.jpg" width="240" alt="横屏播放器：MV 沉浸歌词、经典分栏、封面墙" />
+</p>
 
 ## 更新说明
 
