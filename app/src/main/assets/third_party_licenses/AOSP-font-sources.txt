@@ -1,0 +1,6 @@
+Bundled home-screen typefaces, subset from AOSP font files:
+
+- Roboto: https://android.googlesource.com/platform/external/robolectric/+/refs/heads/master/nativeruntime/src/main/resources/fonts/Roboto-Regular.ttf
+- Noto Sans CJK SC: https://android.googlesource.com/platform/external/robolectric/+/refs/heads/master/nativeruntime/src/main/resources/fonts/NotoSansCJK-Regular.ttc (Simplified Chinese face, collection index 2)
+
+Both fonts are distributed under SIL Open Font License 1.1. The subset files in res/font contain only the characters used by the fixed home-screen labels.

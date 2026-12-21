@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_results_title">Search results</string>
+    <string name="search_results_loading">Searching…</string>
+    <string name="search_results_count">%1$d tracks</string>
+    <string name="search_results_empty">No matching songs</string>
+    <string name="search_results_unavailable">Search results unavailable. Try again.</string>
+    <string name="search_play_sign_in">Sign in to a music account to play</string>
+    <string name="search_song_add">Add to playlist</string>
+    <string name="search_song_info">Song info</string>
+    <string name="search_info_title">Song: %1$s</string>
+    <string name="search_info_artist">Artist: %1$s</string>
+    <string name="search_info_duration">Duration: %1$s</string>
+    <string name="search_info_plays">Plays: %1$d</string>
+    <string name="search_info_album">Album: %1$s</string>
+    <string name="search_info_done">Done</string>
+    <string name="search_song_added">Added to %1$d playlists</string>
+    <string name="search_song_add_failed">Could not add song. Try again.</string>
+</resources>

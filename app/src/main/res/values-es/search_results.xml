@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_results_title">Resultados de búsqueda</string>
+    <string name="search_results_loading">Buscando…</string>
+    <string name="search_results_count">%1$d pistas</string>
+    <string name="search_results_empty">No se encontraron canciones</string>
+    <string name="search_results_unavailable">La búsqueda no está disponible. Inténtalo de nuevo.</string>
+    <string name="search_play_sign_in">Inicia sesión para reproducir</string>
+    <string name="search_song_add">Añadir a una lista</string>
+    <string name="search_song_info">Información de la canción</string>
+    <string name="search_info_title">Canción: %1$s</string>
+    <string name="search_info_artist">Artista: %1$s</string>
+    <string name="search_info_duration">Duración: %1$s</string>
+    <string name="search_info_plays">Reproducciones: %1$d</string>
+    <string name="search_info_album">Álbum: %1$s</string>
+    <string name="search_info_done">Listo</string>
+    <string name="search_song_added">Añadida a %1$d listas</string>
+    <string name="search_song_add_failed">No se pudo añadir la canción. Inténtalo de nuevo.</string>
+</resources>

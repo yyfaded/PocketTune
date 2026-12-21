@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qq_scan_foreground_title">正在等待 QQ 扫码确认</string>
+    <string name="qq_scan_foreground_text">确认后即可回到随听。</string>
+    <string name="qq_scan_save_failed">QQ 已验证，但账号未能保存，请重试。</string>
+</resources>

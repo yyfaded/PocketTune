@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="music_island_title">灵动岛</string>
+    <string name="music_island_service">PocketTune 音乐灵动岛</string>
+    <string name="music_island_accessibility_description">在屏幕顶部显示音乐信息和播放控制。当前窗口所属应用仅用于执行灵动岛的显示与隐藏设置。</string>
+    <string name="music_island_restore_defaults">恢复默认配置</string>
+    <string name="music_island_restore_defaults_message">将音乐灵动岛恢复为 Faded 默认方案。</string>
+    <string name="music_island_restore_defaults_success">已恢复默认配置\n胶囊宽 %3$d dp · 高 %2$d dp · 垂直偏移 %1$d dp</string>
+    <string name="music_island_external_media_description">显示并控制其他应用的播放，需要通知读取权限。</string>
+    <string name="music_island_detect_camera">自适应灵动岛</string>
+    <string name="music_island_detect_camera_message">仅调整垂直位置，让灵动岛顶边位于前置摄像头顶边上方 3 dp。宽高和左右位置保持不变。</string>
+    <string name="music_island_detect_camera_confirm">检测</string>
+    <string name="music_island_detect_camera_success">已按前置摄像头调整垂直位置，其他设置不变</string>
+    <string name="music_island_detect_camera_unavailable">未检测到前置摄像头开孔</string>
+</resources>

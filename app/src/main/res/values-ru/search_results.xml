@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_results_title">Результаты поиска</string>
+    <string name="search_results_loading">Поиск…</string>
+    <string name="search_results_count">Найдено треков: %1$d</string>
+    <string name="search_results_empty">Песни не найдены</string>
+    <string name="search_results_unavailable">Результаты недоступны. Повторите попытку.</string>
+    <string name="search_play_sign_in">Войдите в музыкальный аккаунт для воспроизведения</string>
+    <string name="search_song_add">Добавить в плейлист</string>
+    <string name="search_song_info">О песне</string>
+    <string name="search_info_title">Песня: %1$s</string>
+    <string name="search_info_artist">Исполнитель: %1$s</string>
+    <string name="search_info_duration">Длительность: %1$s</string>
+    <string name="search_info_plays">Прослушиваний: %1$d</string>
+    <string name="search_info_album">Альбом: %1$s</string>
+    <string name="search_info_done">Готово</string>
+    <string name="search_song_added">Добавлено в плейлисты: %1$d</string>
+    <string name="search_song_add_failed">Не удалось добавить песню. Повторите попытку.</string>
+</resources>

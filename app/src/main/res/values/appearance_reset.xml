@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dialog_reset_page_message">确定要重置「%1$s」页的设置吗？</string>
+</resources>

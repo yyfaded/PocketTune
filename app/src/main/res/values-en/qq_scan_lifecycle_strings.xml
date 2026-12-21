@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qq_scan_foreground_title">Waiting for QQ scan confirmation</string>
+    <string name="qq_scan_foreground_text">Return to PocketTune after you confirm.</string>
+    <string name="qq_scan_save_failed">QQ confirmed the sign-in, but the account could not be saved. Please retry.</string>
+</resources>

@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">PocketTune</string>
+    <string name="profile_mine">Mon espace</string><string name="profile_personalization">PERSONNALISATION</string><string name="profile_page_hint">Votre espace musical et vos préférences</string><string name="profile_preferences">Préférences</string><string name="profile_information">Informations</string>
+    <string name="profile_language">Langue</string><string name="profile_theme">Thème et couleurs</string><string name="profile_display">Affichage et langue</string><string name="profile_backup">Sauvegarde et restauration</string><string name="profile_backup_summary">Enregistrer ou restaurer les préférences</string><string name="profile_wallpaper">Arrière-plan</string><string name="profile_glass">Matière de l’interface</string><string name="profile_menu_material">Matière du menu</string><string name="profile_navigation">Navigation inférieure</string><string name="profile_tab_animation">Animation des onglets</string><string name="profile_font_text">Police</string><string name="profile_text_scale">Taille du texte</string><string name="profile_text_scale_summary">Le texte de l’application utilise cette taille</string><string name="text_scale_follow_system">Suivre le système</string><string name="text_scale_custom">Personnalisé</string><string name="profile_settings_about">Paramètres et à propos</string><string name="profile_settings_about_summary">Cache, licences et version</string>
+    <string name="language_system">Suivre le système</string><string name="profile_language_hint">Choisissez la langue de l’application</string><string name="profile_theme_hint">Réglez le mode, la couleur et le style</string><string name="profile_theme_mode">Apparence</string><string name="theme_system">Automatique</string><string name="theme_light">Clair</string><string name="theme_dark">Sombre</string><string name="theme_pure_black">Noir pur</string><string name="theme_pure_black_summary">Fond noir en mode sombre</string><string name="profile_theme_color">Couleur du thème</string><string name="profile_color_style">Style de couleur</string><string name="color_style_vivid">Vif</string><string name="color_style_soft">Doux</string>
+    <string name="color_blue">Bleu</string><string name="color_green">Vert</string><string name="color_purple">Violet</string><string name="color_orange">Orange</string><string name="color_red">Rouge</string><string name="color_teal">Sarcelle</string><string name="color_indigo">Indigo</string>
+    <string name="profile_backup_detail">Exportez les préférences en JSON ou restaurez-les depuis un fichier.</string><string name="profile_export">Exporter</string><string name="profile_export_summary">Enregistrer langue, thème, matières et mise en page</string><string name="profile_import">Importer</string><string name="profile_import_summary">Restaurer depuis un fichier JSON</string><string name="profile_backup_note">Cette sauvegarde contient uniquement les préférences visuelles, pas les morceaux, listes ou caches.</string><string name="profile_backup_saved">Sauvegarde enregistrée</string><string name="profile_backup_failed">Échec de l’enregistrement</string><string name="profile_backup_invalid">Fichier de sauvegarde invalide</string><string name="profile_restore_title">Restaurer les réglages ?</string><string name="profile_restore_confirm">La langue, le thème, les matières et le texte actuels seront remplacés.</string><string name="profile_restore_done">Réglages restaurés</string>
+    <string name="profile_wallpaper_hint">Choisissez le fond de l’accueil</string><string name="wallpaper_default">Fond par défaut</string><string name="wallpaper_white">Blanc minimal</string><string name="wallpaper_black">Nuit noire</string><string name="wallpaper_custom">Choisir une photo</string><string name="wallpaper_pick_hint">Touchez pour choisir une image</string><string name="wallpaper_remove">Supprimer le fond personnalisé</string><string name="wallpaper_changed">Fond modifié</string><string name="wallpaper_failed">Impossible de lire l’image</string>
+    <string name="profile_glass_hint">Choisissez la matière des commandes</string><string name="glass_clear">Verre liquide</string><string name="glass_clear_summary">Sans flou, avec réfraction nette</string><string name="glass_regular">Verre flou</string><string name="glass_regular_summary">Flou léger et réfraction naturelle</string><string name="glass_thick">Verre dépoli</string><string name="glass_thick_summary">Flou prononcé et couleurs vives</string><string name="glass_system">Flou natif</string><string name="glass_system_summary">Verre plat sans réfraction de lentille</string>
+    <string name="profile_navigation_hint">Réglez la position et l’aspect de la barre</string><string name="profile_navigation_position">Position</string><string name="navigation_floating">Flottante</string><string name="navigation_fixed">Ancrée</string><string name="profile_navigation_material">Matière de la barre de navigation</string><string name="navigation_glass">Verre liquide</string><string name="navigation_standard">Surface standard</string><string name="profile_navigation_auto_collapse">Réduction auto de la barre</string><string name="option_on">Activé</string><string name="option_off">Désactivé</string><string name="profile_navigation_ui_material">Matière de la barre</string><string name="profile_navigation_ui_material_tuning">Réglage de la matière de la barre</string><string name="profile_tab_animation_hint">Choisissez la transition entre Accueil et Mon espace</string><string name="animation_slide">Alternance</string><string name="animation_fade">Fondu</string><string name="animation_smooth">Fluide</string>
+    <string name="profile_font_text_hint">Réglez la police, la taille et les textes longs</string><string name="profile_font_family">Police</string><string name="font_system">Système</string><string name="font_round">Arrondie</string><string name="font_serif">Sérif</string><string name="profile_font_size">Taille du texte</string><string name="profile_text_summary">Taille %1$d%% · police %2$s</string>
+    <string name="profile_cache">Cache temporaire</string><string name="profile_cache_summary">Espace utilisé : %1$s · toucher pour vider</string><string name="profile_open_source">Code source et licences</string><string name="profile_open_source_summary">Liquify, AndroidLiquidGlass, polices et icônes</string><string name="profile_open_source_detail">Liquify et AndroidLiquidGlass fournissent les effets de verre et de réfraction ; Kyant Shapes fournit les formes ; Roboto, Noto Sans SC et des icônes libres servent à l’interface.</string><string name="profile_version">Version</string><string name="profile_version_summary">PocketTune %1$s</string><string name="profile_disclaimer">Avertissement</string><string name="profile_disclaimer_short">Apprentissage et recherche de design</string><string name="profile_disclaimer_body">PocketTune est un lecteur et gestionnaire de musique locale destiné à l’apprentissage technique, à la recherche en design d’interaction et aux technologies audio. Il ne fournit ni catalogue en ligne, ni recherche, ni recommandation, ni distribution de contenu.\n\nL’import de lien résout uniquement, sur votre appareil, le lien public que vous collez vous-même (Douyin, Kuaishou, Bilibili, YouTube et URL directes) et enregistre en audio local le contenu auquel vous avez le droit d’accéder. L’application ne sert ni de proxy, ni de cache, ni d’hébergeur pour les contenus de tiers, et ne contourne aucun paiement, abonnement ou chiffrement. N’importez que des contenus auxquels vous avez droit et pour un usage personnel ; ne les utilisez pas pour une diffusion commerciale, une rediffusion ou tout acte portant atteinte au droit d’auteur.\n\nLes playlists, l’historique, les fichiers audio et les pochettes restent dans le répertoire privé de l’application sur cet appareil et ne sont jamais téléversés. Aucun compte, aucune synchronisation cloud, aucune collecte de données personnelles ; la désinstallation supprime ces données locales.\n\nLes droits sur les titres, pochettes et marques affichés appartiennent à leurs titulaires. Vous assumez la responsabilité légale découlant de l’import, du stockage ou du partage de contenus avec cette application.\n\nL’application est fournie « en l’état », sans garantie expresse ou implicite de disponibilité, d’exactitude ou d’adaptation à un usage particulier. L’éditeur décline toute responsabilité pour les pertes directes ou indirectes résultant de son utilisation.</string><string name="profile_about_description">Conçu avec la réfraction physique de Liquify et des matières de verre liquide en couches.</string>
+    <string name="profile_selected">Sélectionné</string><string name="action_back">Retour</string><string name="action_ok">OK</string><string name="action_restore">Restaurer</string><string name="action_cancel">Annuler</string><string name="profile_cache_cleared">Cache vidé</string><string name="home_playlist_section">Mes listes</string><string name="home_all_music">Toute la musique</string><string name="radio_taste_hint">Choisi selon vos goûts</string>
+    <string name="glass_flclash_card">Carte standard</string><string name="glass_flclash_card_summary">Surface unie · sans flou ni réfraction</string>
+    <string name="navigation_material_none">Aucun</string><string name="navigation_material_standard">Standard</string><string name="navigation_material_extreme">Extrême</string>
+    <string name="dialog_tip_title">Astuce</string><string name="dialog_reset_message">Voulez-vous vraiment réinitialiser ?</string><string name="action_reset">Réinitialiser</string>
+    <string name="theme_custom_color">Couleur personnalisée</string>
+    <string name="theme_color_grid">Grille</string>
+    <string name="theme_color_spectrum">Spectre</string>
+    <string name="theme_color_sliders">Curseurs</string>
+    <string name="theme_color_hue">Teinte</string>
+    <string name="theme_color_saturation">Saturation</string>
+    <string name="theme_color_brightness">Luminosité</string>
+    <string name="theme_color_confirm">Valider</string>
+    <string name="profile_user">Utilisateur</string>
+    <string name="profile_settings">Réglages</string>
+    <string name="profile_other">Autres</string>
+    <string name="profile_about">À propos</string>
+    <string name="theme_black_mode">Noir pur</string>
+    <string name="theme_black_standard">Standard</string>
+    <string name="color_style_atmosphere">Atmosphérique</string>
+    <string name="color_style_monochrome">Monochrome</string>
+    <string name="app_title">PocketTune</string>
+    <string name="home_tagline">Gardez près de vous les sons que vous aimez</string>
+    <string name="home_select_playlist">Choisir des playlists</string>
+
+    <string name="home_page_discover">Pour vous</string>
+    <string name="home_page_charts">Classements</string>
+    <string name="home_song_count">%1$d titres</string>
+    <string name="home_play_all">Tout lire</string>
+    <string name="home_play_count">%1$d écoutes</string>
+    <string name="home_unknown_artist">Artiste inconnu</string>
+    <string name="home_section_daily">Sélection du jour</string>
+    <string name="home_daily_hint">Créée à partir des favoris et des écoutes · %1$d titres</string>
+    <string name="home_section_recent">Écoutés récemment</string>
+    <string name="home_section_favorites">Favoris</string>
+    <string name="home_section_new">Nouveautés</string>
+    <string name="home_chart_hot">Les plus écoutés</string>
+    <string name="home_chart_hot_desc">Classés par nombre de lectures</string>
+    <string name="home_chart_total">Classement local · %1$d titres</string>
+    <string name="home_empty_library_title">Aucune playlist</string>
+    <string name="home_empty_library_hint">Importez un lien ou des fichiers locaux en haut à droite</string>
+    <string name="home_empty_discover_title">Rien à recommander</string>
+    <string name="home_empty_discover_hint">Importez de la musique et des sélections apparaîtront ici</string>
+    <string name="home_empty_charts_title">Pas encore de classement</string>
+    <string name="home_empty_charts_hint">Écoutez quelques titres pour créer votre classement</string>
+    <string name="profile_login">Connexion</string>
+    <string name="profile_logout">Se déconnecter</string>
+    <string name="account_login_title">Choisir un mode de connexion</string>
+    <string name="account_login_hint">Connectez-vous pour synchroniser playlists, sélections et historique</string>
+    <string name="account_platform_kugou">Kugou Music</string>
+    <string name="account_platform_qq">QQ Music</string>
+    <string name="account_platform_qishui_picker">Qishui Music (scanner avec Douyin)</string>
+    <string name="account_scan_login">Connexion par QR</string>
+    <string name="account_local_mode">Mode local</string>
+    <string name="account_gender_male">Homme</string>
+    <string name="account_gender_female">Femme</string>
+    <string name="account_level">Lv.%1$d</string>
+    <string name="account_vip">VIP</string>
+    <string name="login_title">Connexion par QR</string>
+    <string name="login_screen_title">Connexion</string>
+    <string name="login_platform_scan_channel">QR %1$s</string>
+    <string name="login_phone_channel">Téléphone</string>
+    <string name="login_douyin_channel">QR Douyin</string>
+    <string name="login_phone_hint">Saisissez votre numéro et le code SMS</string>
+    <string name="login_scan_hint">Ouvrez %1$s et scannez le code</string>
+    <string name="login_qishui_douyin_title">Ouvrez Douyin pour scanner</string>
+    <string name="login_qishui_douyin_subtitle">Qishui Music ne gère pas le scan depuis la galerie — enregistrez le code et scannez dans Douyin</string>
+    <string name="login_qq_channel_qq">QQ</string>
+    <string name="login_qq_channel_wechat">WeChat</string>
+    <string name="login_qq_channel_qqmusic">QR QQ Music</string>
+    <string name="login_qq_hint_qq">Ouvrez QQ et scannez le code</string>
+    <string name="login_qq_hint_wechat">Ouvrez WeChat et scannez le code</string>
+    <string name="login_qq_hint_qqmusic">Ouvrez QQ Music et scannez le code</string>
+    <string name="login_status_loading">Obtention du code…</string>
+    <string name="login_status_waiting">En attente du scan…</string>
+    <string name="login_status_scanned">Scanné — confirmez sur le téléphone</string>
+    <string name="login_status_success">Connecté</string>
+    <string name="login_status_expired">Code expiré</string>
+    <string name="login_refresh">Touchez pour actualiser</string>
+    <string name="login_skip">Plus tard — rester en mode local</string>
+    <string name="login_privacy">Synchronisation des playlists et préférences uniquement ; vos fichiers audio restent ici</string>
+    <string name="login_demo">Connexion de démonstration (API non branchée)</string>
+    <string name="login_steps">Scannez dans le téléphone · confirmez · retour automatique</string>
+    <string name="playlist_menu_edit">Modifier la playlist</string>
+    <string name="playlist_menu_order">Ordre des playlists</string>
+    <string name="playlist_menu_delete">Supprimer la playlist</string>
+    <string name="playlist_menu_icon">Pochette</string>
+    <string name="playlist_menu_choose_cover">Choisir une photo</string>
+    <string name="playlist_menu_rename">Renommer</string>
+    <string name="playlist_menu_confirm_delete">Supprimer</string>
+    <string name="playlist_cover_save_failed">Impossible d’enregistrer la pochette. Réessayez.</string>
+    <string name="playlist_name_save_failed">Impossible d’enregistrer le nom.</string>
+    <string name="playlist_delete_failed">Impossible de supprimer. Réessayez.</string>
+    <string name="playlist_cloud_delete_local_note">Retirée ici uniquement, la playlist en ligne reste intacte</string>
+    <string name="account_view_accounts">Changer de compte</string>
+    <string name="account_signed_in_count">Comptes sur cet appareil : %1$d</string>
+    <string name="account_add_account">Ajouter un compte</string>
+    <string name="account_sign_out_short">Déconnexion</string>
+    <string name="account_sign_out_confirm">Déconnecter %1$s ? Ses listes seront retirées de Mes playlists.</string>
+    <string name="cloud_playlist_owner_count">%1$s · %2$s</string>
+    <string name="cloud_account_sync_retry">Impossible de charger les playlists %2$s de %1$s. Touchez pour réessayer.</string>
+    <string name="dock_scroll_top_hint">Touchez deux fois l’icône de navigation pour remonter</string>
+    <string name="profile_feedback">Commentaires</string>
+    <string name="feedback_channel_email">E-mail</string>
+    <string name="feedback_channel_wechat">WeChat</string>
+    <string name="feedback_channel_qq">QQ</string>
+    <string name="feedback_channel_douyin">Douyin</string>
+    <string name="feedback_channel_kuaishou">Kuaishou</string>
+    <string name="feedback_item_gmail">Gmail</string>
+    <string name="feedback_item_qq_mail">QQ Mail</string>
+    <string name="feedback_item_wechat">ID WeChat</string>
+    <string name="feedback_item_qq">Numéro QQ</string>
+    <string name="feedback_item_douyin_primary">ID Douyin 1</string>
+    <string name="feedback_item_douyin_secondary">ID Douyin 2</string>
+    <string name="feedback_item_kuaishou">ID Kuaishou</string>
+    <string name="feedback_copy">Copier</string>
+    <string name="feedback_copied">Copié</string>
+    <string name="feedback_copied_toast">Copié : %1$s</string>
+</resources>

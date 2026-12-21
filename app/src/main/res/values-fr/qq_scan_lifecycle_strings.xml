@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qq_scan_foreground_title">En attente de la confirmation QQ</string>
+    <string name="qq_scan_foreground_text">Revenez à PocketTune après avoir confirmé.</string>
+    <string name="qq_scan_save_failed">QQ a confirmé la connexion, mais le compte n’a pas pu être enregistré. Réessayez.</string>
+</resources>

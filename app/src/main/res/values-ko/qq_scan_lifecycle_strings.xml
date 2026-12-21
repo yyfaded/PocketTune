@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qq_scan_foreground_title">QQ 스캔 확인 대기 중</string>
+    <string name="qq_scan_foreground_text">확인한 후 PocketTune으로 돌아오세요.</string>
+    <string name="qq_scan_save_failed">QQ 로그인이 확인되었지만 계정을 저장하지 못했습니다. 다시 시도해 주세요.</string>
+</resources>

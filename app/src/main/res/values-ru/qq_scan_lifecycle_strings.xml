@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qq_scan_foreground_title">Ожидание подтверждения в QQ</string>
+    <string name="qq_scan_foreground_text">После подтверждения вернитесь в PocketTune.</string>
+    <string name="qq_scan_save_failed">QQ подтвердил вход, но сохранить аккаунт не удалось. Повторите попытку.</string>
+</resources>

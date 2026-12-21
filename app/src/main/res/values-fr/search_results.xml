@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_results_title">Résultats de recherche</string>
+    <string name="search_results_loading">Recherche…</string>
+    <string name="search_results_count">%1$d titres</string>
+    <string name="search_results_empty">Aucun titre trouvé</string>
+    <string name="search_results_unavailable">Résultats indisponibles. Réessayez.</string>
+    <string name="search_play_sign_in">Connectez-vous pour lire ce titre</string>
+    <string name="search_song_add">Ajouter à une playlist</string>
+    <string name="search_song_info">Informations sur le titre</string>
+    <string name="search_info_title">Titre : %1$s</string>
+    <string name="search_info_artist">Artiste : %1$s</string>
+    <string name="search_info_duration">Durée : %1$s</string>
+    <string name="search_info_plays">Écoutes : %1$d</string>
+    <string name="search_info_album">Album : %1$s</string>
+    <string name="search_info_done">Terminé</string>
+    <string name="search_song_added">Ajouté à %1$d playlists</string>
+    <string name="search_song_add_failed">Impossible d’ajouter le titre. Réessayez.</string>
+</resources>

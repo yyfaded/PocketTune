@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dialog_reset_page_message">“%1$s” 페이지의 설정을 초기화할까요?</string>
+    <string name="flow_title">재생 화면 배경</string>
+</resources>

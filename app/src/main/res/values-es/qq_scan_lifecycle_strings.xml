@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qq_scan_foreground_title">Esperando la confirmación de QQ</string>
+    <string name="qq_scan_foreground_text">Vuelve a PocketTune después de confirmar.</string>
+    <string name="qq_scan_save_failed">QQ confirmó el inicio de sesión, pero no se pudo guardar la cuenta. Inténtalo de nuevo.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_results_title">搜索结果</string>
+    <string name="search_results_loading">正在搜索…</string>
+    <string name="search_results_count">共 %1$d 首</string>
+    <string name="search_results_empty">没有找到相关歌曲</string>
+    <string name="search_results_unavailable">暂时无法获取搜索结果，请重试</string>
+    <string name="search_play_sign_in">请先登录音乐账号再播放</string>
+    <string name="search_song_add">加入歌单</string>
+    <string name="search_song_info">歌曲信息</string>
+    <string name="search_info_title">歌曲：%1$s</string>
+    <string name="search_info_artist">歌手：%1$s</string>
+    <string name="search_info_duration">时长：%1$s</string>
+    <string name="search_info_plays">播放次数：%1$d</string>
+    <string name="search_info_album">专辑：%1$s</string>
+    <string name="search_info_done">完成</string>
+    <string name="search_song_added">已加入 %1$d 个歌单</string>
+    <string name="search_song_add_failed">无法添加歌曲，请重试</string>
+</resources>

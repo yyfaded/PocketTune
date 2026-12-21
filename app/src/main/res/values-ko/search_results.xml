@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_results_title">검색 결과</string>
+    <string name="search_results_loading">검색 중…</string>
+    <string name="search_results_count">총 %1$d곡</string>
+    <string name="search_results_empty">일치하는 곡이 없습니다</string>
+    <string name="search_results_unavailable">검색 결과를 가져올 수 없습니다. 다시 시도하세요.</string>
+    <string name="search_play_sign_in">재생하려면 로그인하세요</string>
+    <string name="search_song_add">재생목록에 추가</string>
+    <string name="search_song_info">곡 정보</string>
+    <string name="search_info_title">곡: %1$s</string>
+    <string name="search_info_artist">아티스트: %1$s</string>
+    <string name="search_info_duration">길이: %1$s</string>
+    <string name="search_info_plays">재생 횟수: %1$d</string>
+    <string name="search_info_album">앨범: %1$s</string>
+    <string name="search_info_done">완료</string>
+    <string name="search_song_added">재생목록 %1$d개에 추가했습니다</string>
+    <string name="search_song_add_failed">곡을 추가할 수 없습니다. 다시 시도하세요.</string>
+</resources>

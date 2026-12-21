@@ -1,0 +1,164 @@
+<resources>
+    <string name="app_name">PocketTune</string>
+    <string name="profile_mine">Моё</string><string name="profile_personalization">ПЕРСОНАЛИЗАЦИЯ</string><string name="profile_page_hint">Музыка и настройки приложения</string><string name="profile_preferences">Предпочтения</string><string name="profile_information">Информация</string>
+    <string name="profile_language">Язык</string><string name="profile_theme">Тема и цвета</string><string name="profile_display">Экран и язык</string><string name="profile_backup">Резервная копия</string><string name="profile_backup_summary">Сохранение и восстановление настроек</string><string name="profile_wallpaper">Фон</string><string name="profile_glass">Материал интерфейса</string><string name="profile_menu_material">Материал меню</string><string name="profile_navigation">Нижняя навигация</string><string name="profile_tab_animation">Анимация вкладок</string><string name="profile_font_text">Шрифт</string><string name="profile_text_scale">Размер текста</string><string name="profile_text_scale_summary">Текст приложения будет отображаться в этом размере</string><string name="text_scale_follow_system">Как в системе</string><string name="text_scale_custom">Настроить</string><string name="profile_settings_about">Настройки и сведения</string><string name="profile_settings_about_summary">Кэш, лицензии и версия</string>
+    <string name="language_system">Как в системе</string><string name="profile_language_hint">Выберите язык приложения</string><string name="profile_theme_hint">Настройте режим, акцент и стиль цветов</string><string name="profile_theme_mode">Оформление</string><string name="theme_system">Авто</string><string name="theme_light">Светлая</string><string name="theme_dark">Тёмная</string><string name="theme_pure_black">Чёрный фон</string><string name="theme_pure_black_summary">Использовать чёрный фон в тёмном режиме</string><string name="profile_theme_color">Цвет темы</string><string name="profile_color_style">Стиль цветов</string><string name="color_style_vivid">Яркий</string><string name="color_style_soft">Мягкий</string>
+    <string name="color_blue">Синий</string><string name="color_green">Зелёный</string><string name="color_purple">Фиолетовый</string><string name="color_orange">Оранжевый</string><string name="color_red">Красный</string><string name="color_teal">Бирюзовый</string><string name="color_indigo">Индиго</string>
+    <string name="profile_backup_detail">Экспортируйте настройки интерфейса в JSON или восстановите их из файла.</string><string name="profile_export">Экспортировать копию</string><string name="profile_export_summary">Сохранить язык, тему, материалы и макет</string><string name="profile_import">Импортировать копию</string><string name="profile_import_summary">Восстановить из сохранённого JSON</string><string name="profile_backup_note">Копия содержит только настройки интерфейса, без песен, плейлистов и кэша.</string><string name="profile_backup_saved">Копия сохранена</string><string name="profile_backup_failed">Не удалось сохранить файл</string><string name="profile_backup_invalid">Файл недействителен или не поддерживается</string><string name="profile_restore_title">Восстановить настройки?</string><string name="profile_restore_confirm">Текущие язык, тема, материалы и параметры текста будут заменены.</string><string name="profile_restore_done">Настройки восстановлены</string>
+    <string name="profile_wallpaper_hint">Выберите фон главного экрана</string><string name="wallpaper_default">Стандартный фон</string><string name="wallpaper_white">Минималистичный белый</string><string name="wallpaper_black">Чёрная ночь</string><string name="wallpaper_custom">Выбрать фото</string><string name="wallpaper_pick_hint">Нажмите, чтобы выбрать изображение</string><string name="wallpaper_remove">Удалить выбранный фон</string><string name="wallpaper_changed">Фон изменён</string><string name="wallpaper_failed">Не удалось прочитать изображение</string>
+    <string name="profile_glass_hint">Выберите материал стекла для элементов</string><string name="glass_clear">Жидкое стекло</string><string name="glass_clear_summary">Без размытия, с чётким преломлением</string><string name="glass_regular">Размытое стекло</string><string name="glass_regular_summary">Лёгкое размытие и естественное преломление</string><string name="glass_thick">Матированное стекло</string><string name="glass_thick_summary">Сильное размытие и насыщенный вид</string><string name="glass_system">Системное размытие</string><string name="glass_system_summary">Плоское стекло без преломления линзы</string>
+    <string name="profile_navigation_hint">Настройте положение и материал панели</string><string name="profile_navigation_position">Положение</string><string name="navigation_floating">Плавающая</string><string name="navigation_fixed">Закреплённая</string><string name="profile_navigation_material">Материал панели навигации</string><string name="navigation_glass">Жидкое стекло</string><string name="navigation_standard">Обычная поверхность</string><string name="profile_navigation_auto_collapse">Автосворачивание панели</string><string name="option_on">Вкл</string><string name="option_off">Выкл</string><string name="profile_navigation_ui_material">Материал панели навигации</string><string name="profile_navigation_ui_material_tuning">Настройка материала панели</string><string name="profile_tab_animation_hint">Выберите переход между Главной и Моё</string><string name="animation_slide">Чередование</string><string name="animation_fade">Затухание</string><string name="animation_smooth">Плавный</string>
+    <string name="profile_font_text_hint">Настройте шрифт, размер и длинные строки</string><string name="profile_font_family">Семейство шрифтов</string><string name="font_system">Системный</string><string name="font_round">Округлый</string><string name="font_serif">С засечками</string><string name="profile_font_size">Размер шрифта</string><string name="profile_text_summary">Размер %1$d%% · шрифт %2$s</string>
+    <string name="profile_cache">Временный кэш</string><string name="profile_cache_summary">Занято: %1$s · нажмите для очистки</string><string name="profile_open_source">Открытый код и лицензии</string><string name="profile_open_source_summary">Liquify, AndroidLiquidGlass, шрифты и значки</string><string name="profile_open_source_detail">Liquify и AndroidLiquidGlass обеспечивают стекло и преломление; Kyant Shapes — формы; Roboto, Noto Sans SC и открытые значки используются в интерфейсе.</string><string name="profile_version">Версия</string><string name="profile_version_summary">PocketTune %1$s</string><string name="profile_disclaimer">Отказ от ответственности</string><string name="profile_disclaimer_short">Для обучения и исследований дизайна</string><string name="profile_disclaimer_body">PocketTune — локальный музыкальный плеер и менеджер библиотеки для технического обучения, исследований интерфейсного дизайна и аудиотехнологий. Приложение не предоставляет онлайн-каталог, поиск, рекомендации или распространение контента.\n\nИмпорт по ссылке обрабатывает только ту публичную ссылку, которую вы сами вставили, и только на вашем устройстве (Douyin, Kuaishou, Bilibili, YouTube и прямые URL), сохраняя доступный вам контент как локальное аудио. Приложение не выступает посредником, не кэширует и не переразмещает контент сторонних платформ и не обходит платный доступ, подписки или шифрование. Импортируйте только тот контент, на который у вас есть право доступа, и только для личного использования; не используйте его для коммерческого распространения, повторной загрузки или нарушения авторских прав.\n\nПлейлисты, история воспроизведения, аудио и обложки хранятся только в приватном каталоге приложения на этом устройстве и никуда не передаются. Здесь нет учётных записей, облачной синхронизации и сбора персональных данных; при удалении приложения эти локальные данные удаляются.\n\nПрава на названия песен, обложки и обозначения, отображаемые в приложении, принадлежат их правообладателям. Ответственность за правовые последствия импорта, хранения или передачи контента несёт пользователь.\n\nПриложение предоставляется «как есть», без явных или подразумеваемых гарантий доступности, точности или пригодности для конкретной цели. Разработчик не несёт ответственности за прямые или косвенные убытки, возникшие в результате использования приложения.</string><string name="profile_about_description">Используются физическое преломление Liquify и многослойные материалы жидкого стекла.</string>
+    <string name="profile_selected">Выбрано</string><string name="action_back">Назад</string><string name="action_ok">ОК</string><string name="action_restore">Восстановить</string><string name="action_cancel">Отмена</string><string name="profile_cache_cleared">Кэш очищен</string><string name="home_playlist_section">Мои плейлисты</string><string name="home_all_music">Вся музыка</string><string name="radio_taste_hint">Подобрано под ваш вкус</string>
+    <string name="glass_flclash_card">Стандартная карточка</string><string name="glass_flclash_card_summary">Сплошная поверхность · без размытия и преломления</string>
+    <string name="navigation_material_none">Нет</string><string name="navigation_material_standard">Стандартный</string><string name="navigation_material_extreme">Максимальный</string>
+    <string name="dialog_tip_title">Подсказка</string><string name="dialog_reset_message">Вы уверены, что хотите выполнить сброс?</string><string name="action_reset">Сброс</string>
+    <string name="theme_custom_color">Свой цвет</string>
+    <string name="theme_color_grid">Сетка</string>
+    <string name="theme_color_spectrum">Спектр</string>
+    <string name="theme_color_sliders">Ползунки</string>
+    <string name="theme_color_hue">Оттенок</string>
+    <string name="theme_color_saturation">Насыщенность</string>
+    <string name="theme_color_brightness">Яркость</string>
+    <string name="theme_color_confirm">Готово</string>
+    <string name="profile_user">Пользователь</string>
+    <string name="profile_settings">Настройки</string>
+    <string name="profile_other">Другое</string>
+    <string name="profile_about">О приложении</string>
+    <string name="theme_black_mode">Чистый чёрный</string>
+    <string name="theme_black_standard">Стандарт</string>
+    <string name="color_style_atmosphere">Атмосферный</string>
+    <string name="color_style_monochrome">Монохромный</string>
+    <string name="app_title">PocketTune</string>
+    <string name="home_tagline">Любимые звуки — всегда рядом</string>
+    <string name="home_select_playlist">Выбрать плейлисты</string>
+
+    <string name="home_page_discover">Для вас</string>
+    <string name="home_page_charts">Чарты</string>
+    <string name="home_song_count">Треков: %1$d</string>
+    <string name="home_play_all">Играть все</string>
+    <string name="home_play_count">Прослушиваний: %1$d</string>
+    <string name="home_unknown_artist">Неизвестный исполнитель</string>
+    <string name="home_section_daily">Подборка дня</string>
+    <string name="home_daily_hint">На основе избранного и истории · %1$d треков</string>
+    <string name="home_section_recent">Недавно слушали</string>
+    <string name="home_section_favorites">Избранное</string>
+    <string name="home_section_new">Новинки</string>
+    <string name="home_chart_hot">Самые прослушиваемые</string>
+    <string name="home_chart_hot_desc">По числу прослушиваний</string>
+    <string name="home_chart_total">Локальный чарт · %1$d треков</string>
+    <string name="home_empty_library_title">Плейлистов пока нет</string>
+    <string name="home_empty_library_hint">Импортируйте ссылку или файлы кнопкой справа сверху</string>
+    <string name="home_empty_discover_title">Пока нечего рекомендовать</string>
+    <string name="home_empty_discover_hint">Импортируйте музыку — здесь появятся подборки по вашему вкусу</string>
+    <string name="home_empty_charts_title">Чарт ещё не готов</string>
+    <string name="home_empty_charts_hint">Послушайте несколько треков, и чарт появится</string>
+    <string name="profile_login">Войти</string>
+    <string name="profile_logout">Выйти</string>
+    <string name="account_login_title">Выберите способ входа</string>
+    <string name="account_login_hint">Войдите, чтобы синхронизировать плейлисты, подборки и историю</string>
+    <string name="account_platform_kugou">Kugou Music</string>
+    <string name="account_platform_kugou_concept">Kugou Music Lite</string>
+    <string name="account_platform_qq">QQ Music</string>
+    <string name="account_platform_qishui_picker">Qishui Music (скан в Douyin)</string>
+    <string name="account_scan_login">Вход по QR-коду</string>
+    <string name="account_local_mode">Локальный режим</string>
+    <string name="account_gender_male">Мужской</string>
+    <string name="account_gender_female">Женский</string>
+    <string name="account_level">Lv.%1$d</string>
+    <string name="account_vip">VIP</string>
+    <string name="login_title">Вход по QR-коду</string>
+    <string name="login_screen_title">Вход</string>
+    <string name="login_platform_scan_channel">QR %1$s</string>
+    <string name="login_phone_channel">Номер телефона</string>
+    <string name="login_douyin_channel">QR Douyin</string>
+    <string name="login_phone_hint">Введите номер телефона и код из СМС</string>
+    <string name="login_scan_hint">Откройте приложение %1$s и отсканируйте код</string>
+    <string name="login_qishui_douyin_title">Откройте приложение Douyin для сканирования</string>
+    <string name="login_qishui_douyin_subtitle">Qishui Music не поддерживает скан из галереи — сохраните код и отсканируйте в Douyin</string>
+    <string name="login_qq_channel_qq">QQ</string>
+    <string name="login_qq_channel_wechat">WeChat</string>
+    <string name="login_qq_channel_qqmusic">QR QQ Music</string>
+    <string name="login_qq_hint_qq">Откройте QQ и отсканируйте код</string>
+    <string name="login_qq_hint_wechat">Откройте WeChat и отсканируйте код</string>
+    <string name="login_qq_hint_qqmusic">Откройте QQ Music и отсканируйте код</string>
+    <string name="login_status_loading">Получаем код…</string>
+    <string name="login_status_waiting">Ожидание сканирования…</string>
+    <string name="login_status_scanned">Код считан — подтвердите на телефоне</string>
+    <string name="login_status_success">Вход выполнен</string>
+    <string name="login_status_expired">Код устарел</string>
+    <string name="login_refresh">Нажмите, чтобы обновить</string>
+    <string name="login_skip">Не сейчас — остаться в локальном режиме</string>
+    <string name="login_privacy">Синхронизируются только плейлисты и настройки; аудио не загружается</string>
+    <string name="login_demo">Демо-вход (до подключения API)</string>
+    <string name="login_steps">Сканируйте в приложении · подтвердите на телефоне · возврат автоматически</string>
+    <string name="playlist_menu_edit">Изменить плейлист</string>
+    <string name="playlist_menu_order">Порядок плейлистов</string>
+    <string name="playlist_menu_delete">Удалить плейлист</string>
+    <string name="playlist_menu_icon">Обложка</string>
+    <string name="playlist_menu_choose_cover">Выбрать фото</string>
+    <string name="playlist_menu_rename">Название</string>
+    <string name="playlist_menu_confirm_delete">Удалить</string>
+    <string name="playlist_cover_save_failed">Не удалось сохранить обложку. Попробуйте ещё раз.</string>
+    <string name="playlist_name_save_failed">Не удалось сохранить название плейлиста.</string>
+    <string name="playlist_delete_failed">Не удалось удалить. Попробуйте ещё раз.</string>
+    <string name="playlist_cloud_delete_local_note">Удаляется только здесь</string>
+    <string name="flow_title">Фон плеера</string>
+    <string name="flow_style">Фон плеера и текста</string>
+    <string name="flow_dynamic">Динамический эффект</string>
+    <string name="flow_pause">Останавливать фон при паузе</string>
+    <string name="flow_speed">Скорость движения</string>
+    <string name="flow_blur">Размытие</string>
+    <string name="flow_brightness">Яркость</string>
+    <string name="flow_home_style">Главная и профиль</string>
+    <string name="flow_player_style">Экран плеера</string>
+    <string name="flow_original">Статичный фон</string>
+    <string name="flow_apple">Apple Music</string>
+    <string name="flow_beautiful">Beautiful Flow</string>
+    <!-- Четвёртый вариант только у группы «главная и профиль». -->
+    <string name="flow_solid">Сплошной</string>
+    <string name="flow_apple_speed">Скорость Apple Music</string>
+    <string name="flow_beautiful_speed">Скорость Beautiful Flow</string>
+    <string name="playlist_menu_pin">Закрепить плейлист</string>
+    <string name="playlist_menu_unpin">Открепить плейлист</string>
+    <string name="song_menu_edit">Изменить трек</string>
+    <string name="song_menu_pin">Закрепить трек</string>
+    <string name="song_menu_order">Порядок треков</string>
+    <string name="song_menu_delete">Удалить трек</string>
+    <string name="song_menu_confirm_delete">Удалить</string>
+    <string name="scroll_back_to_top">Наверх</string>
+    <string name="scroll_to_playing_song">К текущей песне</string>
+    <string name="account_view_accounts">Сменить аккаунт</string>
+    <string name="account_signed_in_count">Аккаунтов на устройстве: %1$d</string>
+    <string name="account_add_account">Добавить аккаунт</string>
+    <string name="account_sign_out_short">Выйти</string>
+    <string name="account_sign_out_confirm">Выйти из аккаунта %1$s? Его плейлисты исчезнут из раздела «Мои плейлисты».</string>
+    <string name="cloud_playlist_owner_count">%1$s · %2$s</string>
+    <string name="cloud_account_sync_retry">Не удалось загрузить плейлисты %2$s для %1$s. Нажмите, чтобы повторить.</string>
+    <string name="music_island_restore_defaults">Восстановить настройки по умолчанию</string>
+    <string name="music_island_restore_defaults_message">Восстановить настройки музыкального островка из профиля Faded.</string>
+    <string name="music_island_restore_defaults_success">Настройки по умолчанию восстановлены\nШирина %3$d dp · Высота %2$d dp · Смещение %1$d dp</string>
+    <string name="music_island_detect_camera">Автонастройка островка</string>
+    <string name="music_island_detect_camera_message">Сместить островок по вертикали: его верхний край будет на 3 dp выше верхнего края фронтальной камеры. Размеры и положение по горизонтали не изменятся.</string>
+    <string name="music_island_detect_camera_confirm">Определить</string>
+    <string name="music_island_detect_camera_success">Вертикальное положение настроено по фронтальной камере. Остальные настройки не изменены.</string>
+    <string name="music_island_detect_camera_unavailable">Вырез фронтальной камеры не найден</string>
+    <string name="dock_scroll_top_hint">Дважды нажмите значок навигации, чтобы перейти к началу</string>
+    <string name="profile_feedback">Обратная связь</string>
+    <string name="feedback_channel_email">Почта</string>
+    <string name="feedback_channel_wechat">WeChat</string>
+    <string name="feedback_channel_qq">QQ</string>
+    <string name="feedback_channel_douyin">Douyin</string>
+    <string name="feedback_channel_kuaishou">Kuaishou</string>
+    <string name="feedback_item_gmail">Gmail</string>
+    <string name="feedback_item_qq_mail">QQ Mail</string>
+    <string name="feedback_item_wechat">ID WeChat</string>
+    <string name="feedback_item_qq">Номер QQ</string>
+    <string name="feedback_item_douyin_primary">ID Douyin 1</string>
+    <string name="feedback_item_douyin_secondary">ID Douyin 2</string>
+    <string name="feedback_item_kuaishou">ID Kuaishou</string>
+    <string name="feedback_copy">Копировать</string>
+    <string name="feedback_copied">Скопировано</string>
+    <string name="feedback_copied_toast">Скопировано: %1$s</string>
+</resources>

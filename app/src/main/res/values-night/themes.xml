@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PocketTune" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- 暗色模式下启动瞬间的窗口背景 = 深黑蓝 #100F14（跟暗色开屏图一致，不闪白） -->
+        <item name="android:windowBackground">@color/splash_bg_dark</item>
+        <!-- Android 12+ 系统开屏背景 + 隐藏中间图标（只留纯色，无缝进自己的开屏） -->
+        <item name="android:windowSplashScreenBackground">@color/splash_bg_dark</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_blank</item>
+    </style>
+</resources>

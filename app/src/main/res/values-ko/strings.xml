@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">PocketTune</string>
+    <string name="profile_mine">내 공간</string><string name="profile_personalization">개인 설정</string><string name="profile_page_hint">음악 공간 및 앱 환경설정</string><string name="profile_preferences">환경설정</string><string name="profile_information">앱 정보</string>
+    <string name="profile_language">언어</string><string name="profile_theme">테마 및 색상</string><string name="profile_display">화면 및 언어</string><string name="profile_backup">백업 및 복원</string><string name="profile_backup_summary">화면 설정 저장 또는 복원</string><string name="profile_wallpaper">배경</string><string name="profile_glass">UI 재질</string><string name="profile_menu_material">메뉴 재질</string><string name="profile_navigation">하단 탐색</string><string name="profile_tab_animation">탭 애니메이션</string><string name="profile_font_text">글꼴</string><string name="profile_text_scale">텍스트 크기</string><string name="profile_text_scale_summary">앱의 텍스트를 이 크기로 표시합니다</string><string name="text_scale_follow_system">시스템 설정 따르기</string><string name="text_scale_custom">사용자 지정</string><string name="profile_settings_about">설정 및 정보</string><string name="profile_settings_about_summary">캐시, 라이선스 및 버전 정보</string>
+    <string name="language_system">시스템 설정 따르기</string><string name="profile_language_hint">앱 표시 언어 선택</string><string name="profile_theme_hint">테마 모드, 강조 색상 및 스타일 조정</string><string name="profile_theme_mode">화면 모드</string><string name="theme_system">자동</string><string name="theme_light">라이트</string><string name="theme_dark">다크</string><string name="theme_pure_black">완전한 검정</string><string name="theme_pure_black_summary">다크 모드에서 검정 배경 사용</string><string name="profile_theme_color">테마 색상</string><string name="profile_color_style">색상 스타일</string><string name="color_style_vivid">선명하게</string><string name="color_style_soft">부드럽게</string>
+    <string name="color_blue">파랑</string><string name="color_green">초록</string><string name="color_purple">보라</string><string name="color_orange">주황</string><string name="color_red">빨강</string><string name="color_teal">청록</string><string name="color_indigo">남색</string>
+    <string name="profile_backup_detail">화면 설정을 JSON 파일로 내보내거나 파일에서 복원합니다.</string><string name="profile_export">백업 내보내기</string><string name="profile_export_summary">언어, 테마, 재질 및 레이아웃 저장</string><string name="profile_import">백업 가져오기</string><string name="profile_import_summary">저장된 JSON 파일에서 복원</string><string name="profile_backup_note">백업에는 화면 설정만 포함되며 음악, 재생목록, 캐시는 포함되지 않습니다.</string><string name="profile_backup_saved">백업을 저장했습니다</string><string name="profile_backup_failed">백업 저장 실패</string><string name="profile_backup_invalid">잘못되었거나 지원하지 않는 파일입니다</string><string name="profile_restore_title">설정을 복원할까요?</string><string name="profile_restore_confirm">현재 언어, 테마, 재질 및 텍스트 설정이 백업 내용으로 바뀝니다.</string><string name="profile_restore_done">설정을 복원했습니다</string>
+    <string name="profile_wallpaper_hint">홈 화면 배경 선택</string><string name="wallpaper_default">기본 배경</string><string name="wallpaper_white">미니멀 화이트</string><string name="wallpaper_black">블랙 나이트</string><string name="wallpaper_custom">사진에서 선택</string><string name="wallpaper_pick_hint">탭하여 이미지 선택</string><string name="wallpaper_remove">사용자 배경 삭제</string><string name="wallpaper_changed">배경을 변경했습니다</string><string name="wallpaper_failed">이미지를 읽을 수 없습니다</string>
+    <string name="profile_glass_hint">컨트롤에 사용할 유리 재질 선택</string><string name="glass_clear">리퀴드 글래스</string><string name="glass_clear_summary">블러 없이 선명한 굴절</string><string name="glass_regular">블러 글래스</string><string name="glass_regular_summary">가벼운 블러와 자연스러운 굴절</string><string name="glass_thick">반투명 유리</string><string name="glass_thick_summary">강한 블러와 선명한 질감</string><string name="glass_system">기본 블러</string><string name="glass_system_summary">렌즈 굴절 없는 평면 유리</string>
+    <string name="profile_navigation_hint">바 위치와 표면 스타일 설정</string><string name="profile_navigation_position">위치</string><string name="navigation_floating">플로팅</string><string name="navigation_fixed">하단 고정</string><string name="profile_navigation_material">내비게이션 바 재질</string><string name="navigation_glass">리퀴드 글래스</string><string name="navigation_standard">표준 표면</string><string name="profile_navigation_auto_collapse">내비게이션 자동 축소</string><string name="option_on">켜기</string><string name="option_off">끄기</string><string name="profile_navigation_ui_material">내비게이션 UI 재질</string><string name="profile_navigation_ui_material_tuning">내비게이션 UI 재질 조절</string><string name="profile_tab_animation_hint">홈과 내 공간 사이의 전환 방식 선택</string><string name="animation_slide">교차</string><string name="animation_fade">페이드</string><string name="animation_smooth">부드럽게</string>
+    <string name="profile_font_text_hint">글꼴, 크기 및 긴 텍스트 표시 조정</string><string name="profile_font_family">글꼴</string><string name="font_system">시스템 기본</string><string name="font_round">둥근 글꼴</string><string name="font_serif">명조</string><string name="profile_font_size">글자 크기</string><string name="profile_text_summary">크기 %1$d%% · %2$s 글꼴</string>
+    <string name="profile_cache">임시 캐시</string><string name="profile_cache_summary">사용 공간: %1$s · 탭하여 삭제</string><string name="profile_open_source">오픈소스 및 라이선스</string><string name="profile_open_source_summary">Liquify, AndroidLiquidGlass, 글꼴 및 아이콘</string><string name="profile_open_source_detail">Liquify와 AndroidLiquidGlass는 유리 및 굴절 효과를 제공하고, Kyant Shapes는 도형을 제공합니다. Roboto, Noto Sans SC 및 오픈 아이콘은 화면에 사용됩니다.</string><string name="profile_version">버전</string><string name="profile_version_summary">PocketTune %1$s</string><string name="profile_disclaimer">면책 조항</string><string name="profile_disclaimer_short">학습 및 디자인 연구용</string><string name="profile_disclaimer_body">PocketTune은 기술 학습, 인터랙션 디자인 연구, 오디오 기술 연구를 위한 로컬 음악 플레이어 및 라이브러리 관리 도구입니다. 온라인 카탈로그, 검색, 추천, 콘텐츠 배포 기능은 제공하지 않습니다.\n\n링크 가져오기는 사용자가 직접 붙여넣은 공개 링크(Douyin, Kuaishou, Bilibili, YouTube, 직접 URL)를 기기 내에서만 분석하여, 접근 권한이 있는 콘텐츠를 로컬 오디오로 저장합니다. 이 앱은 제3자 플랫폼의 콘텐츠를 대리 수집·캐시·재배포하지 않으며, 유료 결제·멤버십·암호화를 우회하지 않습니다. 접근 권한이 있고 개인적 사용에 한정된 콘텐츠만 가져오세요. 상업적 배포, 재업로드, 저작권 침해 행위에 사용해서는 안 됩니다.\n\n재생목록, 재생 기록, 오디오, 커버 이미지는 기기의 앱 전용 디렉터리에만 저장되며 외부로 전송되지 않습니다. 계정, 클라우드 동기화, 개인정보 수집 기능은 없습니다. 앱을 삭제하면 이러한 로컬 데이터도 함께 삭제됩니다.\n\n앱에 표시되는 곡 제목, 커버 이미지, 관련 표장의 권리는 각 권리자에게 있습니다. 이 앱으로 콘텐츠를 가져오거나 저장·공유하여 발생하는 법적 책임은 사용자에게 있습니다.\n\n이 앱은 “있는 그대로” 제공되며, 가용성·정확성·특정 목적 적합성에 대한 명시적 또는 묵시적 보증을 하지 않습니다. 이 앱 사용으로 발생한 직간접적 손실에 대해 개발자는 책임지지 않습니다.</string><string name="profile_about_description">Liquify 물리 굴절과 다층 리퀴드 글래스 재질로 제작되었습니다.</string>
+    <string name="profile_selected">선택됨</string><string name="action_back">뒤로</string><string name="action_ok">확인</string><string name="action_restore">복원</string><string name="action_cancel">취소</string><string name="profile_cache_cleared">캐시를 삭제했습니다</string><string name="home_playlist_section">내 재생목록</string><string name="home_all_music">전체 음악</string><string name="radio_taste_hint">취향에 맞춰 추천</string>
+    <string name="glass_flclash_card">표준 카드</string><string name="glass_flclash_card_summary">단색 카드 표면 · 흐림 및 굴절 없음</string>
+    <string name="navigation_material_none">없음</string><string name="navigation_material_standard">표준</string><string name="navigation_material_extreme">극한</string>
+    <string name="dialog_tip_title">안내</string><string name="dialog_reset_message">초기화하시겠습니까?</string><string name="action_reset">초기화</string>
+    <string name="theme_custom_color">사용자 지정 색상</string>
+    <string name="theme_color_grid">그리드</string>
+    <string name="theme_color_spectrum">스펙트럼</string>
+    <string name="theme_color_sliders">슬라이더</string>
+    <string name="theme_color_hue">색조</string>
+    <string name="theme_color_saturation">채도</string>
+    <string name="theme_color_brightness">밝기</string>
+    <string name="theme_color_confirm">확인</string>
+    <string name="profile_user">사용자</string>
+    <string name="profile_settings">설정</string>
+    <string name="profile_other">기타</string>
+    <string name="profile_about">정보</string>
+    <string name="theme_black_mode">순수 검정</string>
+    <string name="theme_black_standard">표준</string>
+    <string name="color_style_atmosphere">분위기</string>
+    <string name="color_style_monochrome">모노크롬</string>
+    <string name="app_title">PocketTune</string>
+    <string name="home_tagline">좋아하는 소리를 곁에</string>
+    <string name="home_select_playlist">재생목록 선택</string>
+
+    <string name="home_page_discover">추천</string>
+    <string name="home_page_charts">차트</string>
+    <string name="home_song_count">%1$d곡</string>
+    <string name="home_play_all">모두 재생</string>
+    <string name="home_play_count">%1$d회</string>
+    <string name="home_unknown_artist">알 수 없는 아티스트</string>
+    <string name="home_section_daily">오늘의 추천</string>
+    <string name="home_daily_hint">즐겨찾기와 재생 기록으로 생성 · %1$d곡</string>
+    <string name="home_section_recent">최근 들은 곡</string>
+    <string name="home_section_favorites">즐겨찾기</string>
+    <string name="home_section_new">신곡</string>
+    <string name="home_chart_hot">재생 많은 곡</string>
+    <string name="home_chart_hot_desc">재생 횟수 기준</string>
+    <string name="home_chart_total">로컬 차트 · 총 %1$d곡</string>
+    <string name="home_empty_library_title">아직 플레이리스트가 없습니다</string>
+    <string name="home_empty_library_hint">오른쪽 위에서 링크나 로컬 파일을 가져오세요</string>
+    <string name="home_empty_discover_title">추천할 음악이 없습니다</string>
+    <string name="home_empty_discover_hint">음악을 가져오면 취향에 맞는 목록이 표시됩니다</string>
+    <string name="home_empty_charts_title">아직 차트가 없습니다</string>
+    <string name="home_empty_charts_hint">몇 곡 재생하면 여기에 차트가 표시됩니다</string>
+    <string name="profile_login">로그인</string>
+    <string name="profile_logout">로그아웃</string>
+    <string name="account_login_title">로그인 방법 선택</string>
+    <string name="account_login_hint">로그인하면 플레이리스트, 추천, 재생 기록을 동기화할 수 있습니다</string>
+    <string name="account_platform_kugou">Kugou Music</string>
+    <string name="account_platform_qq">QQ Music</string>
+    <string name="account_platform_qishui_picker">치수이 뮤직 (도우인 스캔)</string>
+    <string name="account_scan_login">QR 로그인</string>
+    <string name="account_local_mode">로컬 모드</string>
+    <string name="account_gender_male">남성</string>
+    <string name="account_gender_female">여성</string>
+    <string name="account_level">Lv.%1$d</string>
+    <string name="account_vip">VIP</string>
+    <string name="login_title">QR 로그인</string>
+    <string name="login_screen_title">로그인</string>
+    <string name="login_platform_scan_channel">%1$s QR</string>
+    <string name="login_phone_channel">휴대폰 번호</string>
+    <string name="login_douyin_channel">Douyin QR</string>
+    <string name="login_phone_hint">휴대폰 번호와 문자 인증 코드를 입력하세요</string>
+    <string name="login_scan_hint">%1$s 앱에서 QR 코드를 스캔하세요</string>
+    <string name="login_qishui_douyin_title">「Douyin」 앱을 열어 스캔하세요</string>
+    <string name="login_qishui_douyin_subtitle">치수이 뮤직은 앨범 QR 스캔을 지원하지 않습니다. 저장 후 Douyin에서 스캔하세요</string>
+    <string name="login_qq_channel_qq">QQ</string>
+    <string name="login_qq_channel_wechat">WeChat</string>
+    <string name="login_qq_channel_qqmusic">QQ Music QR</string>
+    <string name="login_qq_hint_qq">QQ 앱에서 QR 코드를 스캔하세요</string>
+    <string name="login_qq_hint_wechat">WeChat에서 QR 코드를 스캔하세요</string>
+    <string name="login_qq_hint_qqmusic">QQ Music 앱에서 QR 코드를 스캔하세요</string>
+    <string name="login_status_loading">QR 코드를 가져오는 중…</string>
+    <string name="login_status_waiting">스캔 대기 중…</string>
+    <string name="login_status_scanned">스캔됨 · 휴대폰에서 확인하세요</string>
+    <string name="login_status_success">로그인되었습니다</string>
+    <string name="login_status_expired">QR 코드가 만료되었습니다</string>
+    <string name="login_refresh">탭하여 새로 고침</string>
+    <string name="login_skip">나중에 — 로컬 모드로 계속</string>
+    <string name="login_privacy">플레이리스트와 설정만 동기화되며 음원은 업로드되지 않습니다</string>
+    <string name="login_demo">데모 로그인 (API 연결 전)</string>
+    <string name="login_steps">앱에서 스캔 · 휴대폰에서 확인 · 자동 복귀</string>
+    <string name="playlist_menu_edit">재생목록 편집</string>
+    <string name="playlist_menu_order">재생목록 순서</string>
+    <string name="playlist_menu_delete">재생목록 삭제</string>
+    <string name="playlist_menu_icon">표지</string>
+    <string name="playlist_menu_choose_cover">사진 선택</string>
+    <string name="playlist_menu_rename">이름 변경</string>
+    <string name="playlist_menu_confirm_delete">삭제</string>
+    <string name="playlist_cover_save_failed">표지를 저장하지 못했습니다. 다시 시도하세요.</string>
+    <string name="playlist_name_save_failed">이름을 저장하지 못했습니다.</string>
+    <string name="playlist_delete_failed">삭제하지 못했습니다. 다시 시도하세요.</string>
+    <string name="playlist_cloud_delete_local_note">이 앱에서만 삭제됩니다</string>
+    <string name="account_view_accounts">계정 전환</string>
+    <string name="account_signed_in_count">이 기기의 계정 %1$d개</string>
+    <string name="account_add_account">계정 추가</string>
+    <string name="account_sign_out_short">로그아웃</string>
+    <string name="account_sign_out_confirm">%1$s 계정에서 로그아웃할까요? 이 계정의 플레이리스트가 내 플레이리스트에서 사라집니다.</string>
+    <string name="cloud_playlist_owner_count">%1$s · %2$s</string>
+    <string name="cloud_account_sync_retry">%1$s의 %2$s 플레이리스트를 불러오지 못했습니다. 눌러서 다시 시도하세요.</string>
+    <string name="dock_scroll_top_hint">탐색 아이콘을 두 번 탭하면 맨 위로 이동합니다</string>
+    <string name="profile_feedback">피드백</string>
+    <string name="feedback_channel_email">이메일</string>
+    <string name="feedback_channel_wechat">위챗</string>
+    <string name="feedback_channel_qq">QQ</string>
+    <string name="feedback_channel_douyin">더우인</string>
+    <string name="feedback_channel_kuaishou">콰이서우</string>
+    <string name="feedback_item_gmail">Gmail</string>
+    <string name="feedback_item_qq_mail">QQ 메일</string>
+    <string name="feedback_item_wechat">위챗 ID</string>
+    <string name="feedback_item_qq">QQ 번호</string>
+    <string name="feedback_item_douyin_primary">더우인 ID 1</string>
+    <string name="feedback_item_douyin_secondary">더우인 ID 2</string>
+    <string name="feedback_item_kuaishou">콰이서우 ID</string>
+    <string name="feedback_copy">복사</string>
+    <string name="feedback_copied">복사됨</string>
+    <string name="feedback_copied_toast">%1$s 복사됨</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dialog_reset_page_message">「%1$s」ページの設定をリセットしますか？</string>
+    <string name="flow_title">再生画面の背景</string>
+</resources>

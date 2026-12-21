@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="qq_scan_foreground_title">QQ のスキャン確認を待機中</string>
+    <string name="qq_scan_foreground_text">確認後、PocketTune に戻れます。</string>
+    <string name="qq_scan_save_failed">QQ で認証されましたが、アカウントを保存できませんでした。再試行してください。</string>
+</resources>
