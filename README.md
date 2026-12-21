@@ -17,6 +17,8 @@ PocketTune 是一款 Android 音乐播放器。部分界面采用液态玻璃效
 1. 酷狗音乐概念版风格首页
 2. QQ 音乐风格首页
 
+> 注：因动图经过压缩，预览画面略有模糊，实际清晰度与流畅度以实机为准。
+
 <p align="center">
   <img src="docs/media/kugou-home.gif" width="240" alt="酷狗音乐概念版风格首页" />
   <img src="docs/media/qq-home.gif" width="240" alt="QQ 音乐风格首页" />
